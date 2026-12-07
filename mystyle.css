@@ -1,0 +1,82 @@
+/* PALETTE: lake and weddings */
+:root {
+    --primary: #FAF7F2;    /* ivory: page background */
+    --secondary: #1D3F66;  /* lake blue: text, titles, hero block */
+    --tertiary: #B8975A;   /* champagne gold: ONLY details */
+}
+
+body {
+    margin: 0;
+    background-color: var(--primary);
+    color: var(--secondary);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+h1, h2, h3 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+/* HERO */
+.hero {
+    display: flex;
+    height: 100vh;
+}
+
+.hero-text {
+    width: 45%;              /* text block: 45% of the screen */
+    box-sizing: border-box;  /* padding stays inside the 40% */
+    background-color: var(--secondary);
+    color: var(--primary);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0 5%;
+}
+
+.hero-photo {
+    width: 55%;              /* photo: 55%, bigger */
+    background-image: url("imgs/villa-hero.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.hero h1 {
+    font-size: 4.2rem;
+    line-height: 1.1;
+    margin: 0;
+}
+
+.subtitle {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-style: italic;
+    font-size: 1.6rem;
+    line-height: 1.6;        /* space between the lines */
+}
+
+.opening {
+    color: var(--tertiary);
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+@media (max-width: 800px) {
+    .hero {
+        flex-direction: column;
+    }
+
+    .hero-text,
+    .hero-photo {
+        width: 100%;
+        flex: 1;
+    }
+
+    .hero h1 {
+        font-size: 3.2rem;
+    }
+
+    .subtitle {
+        font-size: 1.4rem;
+    }
+}
