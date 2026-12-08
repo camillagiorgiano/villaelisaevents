@@ -50,10 +50,12 @@ h1, h2, h3 {
     color: var(--tertiary);
 }
 
-.navbar .logo {
+.navbar .logo img {
     font-family: Georgia, serif;
     font-size: 1.5rem;
     margin-left: 0;
+    height: 70px;
+    display: block;
 }
 
 .navbar .btn,
@@ -130,6 +132,39 @@ h1, h2, h3 {
     font-size: 1.1rem;
 }
 
+/* SECTIONS */
+.section {
+    padding: 80px 8%;
+}
+
+.section h2 {
+    font-size: 2.6rem;
+    text-align: center;
+    margin-top: 0;
+}
+
+/* DECORATIVE LINE */
+.section h2::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 2px;
+    background-color: var(--tertiary);
+    margin: 15px auto 0;
+}
+
+/* THE VILLA */
+.intro {
+    max-width: 700px;        
+    margin: 0 auto;        
+    text-align: center;
+}
+
+.intro p {
+    font-size: 1.2rem;
+    line-height: 1.8;
+}
+
 /* RESPONSIVE */
 @media (max-width: 800px) {
     .menu a,
@@ -139,6 +174,14 @@ h1, h2, h3 {
 
     .menu .btn {
         display: inline-block;   
+    }
+
+     .navbar .logo img {
+        height: 50px;            
+    }
+
+    .section {
+        padding: 50px 6%;
     }
 
     .hero-photo {
