@@ -1,8 +1,8 @@
-/* PALETTE: lake and weddings */
+/* COLOR SCHEME */
 :root {
-    --primary: #FAF7F2;    /* ivory: page background */
-    --secondary: #1D3F66;  /* lake blue: text, titles, hero block */
-    --tertiary: #B8975A;   /* champagne gold: ONLY details */
+    --primary: #FAF7F2;   
+    --secondary: #1D3F66;  
+    --tertiary: #B88C5A;   
 }
 
 body {
@@ -16,28 +16,97 @@ h1, h2, h3 {
     font-family: Georgia, 'Times New Roman', Times, serif;
 }
 
-/* HERO */
-.hero {
+/* BUTTON */
+.btn {
+    display: inline-block;
+    background-color: var(--tertiary);
+    color: var(--primary);
+    padding: 12px 24px;
+    text-decoration: none;
+}
+
+/* NAVIGATION */
+.navbar {
     display: flex;
+    justify-content: space-between;   
+    align-items: center;
+    padding: 15px 5%;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+}
+
+.navbar a,
+.dropbtn {
+    color: var(--secondary);
+    text-decoration: none;
+    margin-left: 25px;
+}
+
+.navbar a:hover,
+.dropbtn:hover {
+    color: var(--tertiary);
+}
+
+.navbar .logo {
+    font-family: Georgia, serif;
+    font-size: 1.5rem;
+    margin-left: 0;
+}
+
+.navbar .btn,
+.navbar .btn:hover {
+    color: var(--primary);
+}
+
+/* DROP-DOWN MENU */
+.dropdown {
+    position: relative;        
+}
+
+.dropbtn {
+    background: none;
+    border: none;
+    font-family: inherit;
+    font-size: inherit;
+    cursor: pointer;
+}
+
+.dropdown-content {
+    display: none;               
+    position: absolute;
+    left: 25px;
+    background-color: var(--primary);
+    border: 1px solid var(--tertiary);
+    min-width: 190px;
+    z-index: 1;                 
+}
+
+.dropdown-content a {
+    display: block;
+    margin: 0;
+    padding: 12px 16px;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;            
+}
+
+/* HERO */
+.hero-photo {
     height: 100vh;
+    background-image: url("imgs/villa-hero-wide.jpg");
+    background-size: cover;
+    background-position: center top;
 }
 
 .hero-text {
-    width: 45%;              /* text block: 45% of the screen */
-    box-sizing: border-box;  /* padding stays inside the 40% */
     background-color: var(--secondary);
     color: var(--primary);
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    padding: 0 5%;
-}
-
-.hero-photo {
-    width: 55%;              /* photo: 55%, bigger */
-    background-image: url("imgs/villa-hero.jpg");
-    background-size: cover;
-    background-position: center;
+    text-align: center;
+    padding: 50px 8%;
 }
 
 .hero h1 {
@@ -50,7 +119,7 @@ h1, h2, h3 {
     font-family: Georgia, 'Times New Roman', Times, serif;
     font-style: italic;
     font-size: 1.6rem;
-    line-height: 1.6;        /* space between the lines */
+    line-height: 1.6;
 }
 
 .opening {
@@ -61,22 +130,26 @@ h1, h2, h3 {
     font-size: 1.1rem;
 }
 
+/* RESPONSIVE */
 @media (max-width: 800px) {
-    .hero {
-        flex-direction: column;
+    .menu a,
+    .dropdown {
+        display: none;           
     }
 
-    .hero-text,
+    .menu .btn {
+        display: inline-block;   
+    }
+
     .hero-photo {
-        width: 100%;
-        flex: 1;
+        height: 45vh;
     }
 
     .hero h1 {
-        font-size: 3.2rem;
+        font-size: 3rem;
     }
 
     .subtitle {
-        font-size: 1.4rem;
+        font-size: 1.3rem;
     }
 }
