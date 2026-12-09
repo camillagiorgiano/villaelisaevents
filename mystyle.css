@@ -161,9 +161,68 @@ h1, h2, h3 {
 }
 
 .intro p {
-    font-size: 1.2rem;
+    font-size : 1.2rem;
     line-height: 1.8;
 }
+
+/* THE SPACES */
+.carousel {
+    display: flex;
+    align-items: center;     
+    gap: 15px;
+}
+
+.gallery {
+    display: flex;
+    gap: 20px;
+    overflow-x: hidden;      
+    scroll-behavior: smooth; 
+}
+
+.space {
+    flex: 0 0 calc((100% - 40px) / 3);   
+    margin: 0;
+}
+
+.space.img {
+    width: 100%;
+    display: block;
+    height: 380px;
+    object-fit: cover;
+}
+
+.space img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;       
+    display: block;
+}
+
+.space h3 {
+    font-size: 1.4rem;
+    margin: 15px 0 5px;
+}
+
+.space p {
+    margin: 0;
+    line-height: 1.6;
+}
+
+.arrow {
+    background-color: var(--secondary);
+    color: var(--primary);
+    border: none;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    font-size: 1.2rem;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.arrow:hover {
+    background-color: var(--tertiary);
+}   
 
 /* RESPONSIVE */
 @media (max-width: 800px) {
@@ -182,6 +241,14 @@ h1, h2, h3 {
 
     .section {
         padding: 50px 6%;
+    }
+
+    .space {
+        flex: 0 0 100%;          
+    }
+
+    .space img {
+        height: 300px;
     }
 
     .hero-photo {
