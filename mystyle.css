@@ -283,6 +283,106 @@ h1, h2, h3 {
     font-size: 1.3rem;
 }
 
+/* FAMILY BUSINESS */
+.about-content {
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.about-photo {
+    width: 40%;
+    height: 560px;
+    object-fit: cover;               
+    border: 2px solid var(--tertiary);
+}
+
+.about-text {
+    width: 60%;    
+}
+
+.about-intro {
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 1.4rem;
+    line-height: 1.5;
+}
+
+.about-text h3 {
+    font-family: Georgia, serif;
+    color: var(--tertiary);
+    font-size: 1.3rem;
+    margin: 25px 0 5px;
+}
+
+.about-text p {
+    line-height: 1.6;
+    margin: 0;
+}
+
+.about-text .about-note {
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid var(--tertiary);   
+    font-style: italic;
+}
+
+/*  CONTACT  */
+.contact-intro {
+    text-align: center;
+    margin: 0 0 40px;
+}
+
+.contact-content {
+    display: flex;                  
+    gap: 50px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.contact-form {
+    width: 50%;
+    display: flex;
+    flex-direction: column;         
+}
+
+.contact-form label {
+    font-weight: bold;
+    margin: 15px 0 5px;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+    padding: 10px;
+    border: 1px solid var(--secondary);
+    background-color: white;
+    font-family: Verdana, sans-serif;
+    font-size: 1rem;
+}
+
+.contact-form .btn {
+    margin-top: 25px;
+    border: none;
+    font-size: 1 rem;
+    cursor: pointer;
+    align-self: flex-start;          
+}
+
+.form-message {
+    color: var(--tertiary);
+    font-weight: bold;
+}
+
+.map{
+    width: 50%;
+    min-height: 450px;
+    border: 2px solid var(--tertiary);
+}
+
+
 /* RESPONSIVE */
 @media (max-width: 800px) {
     .menu a,
@@ -324,5 +424,30 @@ h1, h2, h3 {
 
     .events-grid {
         grid-template-columns: 1fr 1fr;   
+    }
+
+    .about-content {
+        flex-direction: column;   
+    }
+
+    .about-photo,
+    .about-text {
+        width: 100%;              
+    }
+
+    .about-photo {
+        height: 420px;
+    }
+
+    .contact-content {
+        flex-direction: column;   
+    }
+
+    .contact-form {
+        width: 100%;              
+    }
+
+    .map {
+        min-height: 300%;              
     }
 }
