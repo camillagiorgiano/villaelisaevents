@@ -588,6 +588,7 @@ h1, h2, h3 {
     .menu .btn {
         display: inline-block;  
         padding: 10px 16px; 
+        margin-left: 0;
     }
 
     .dropdown-content a {
@@ -603,6 +604,7 @@ h1, h2, h3 {
         margin-left: 0;
         margin-right: 15px;
         white-space: nowrap;
+        margin-right: 10px;
     }
 
      .navbar .logo img {
