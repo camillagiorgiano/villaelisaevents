@@ -581,8 +581,7 @@ h1, h2, h3 {
 
 /* RESPONSIVE */
 @media (max-width: 800px) {
-    .menu a,
-    .dropdown {
+    .menu a {
         display: none;           
     }
 
@@ -590,6 +589,20 @@ h1, h2, h3 {
         display: inline-block;   
     }
 
+    .dropdown-content a {
+        display: block;
+    }
+
+    .dropdown-content {
+        left: auto;
+        right: 0;
+    }
+
+    .dropbtn {
+        margin-left: 0;
+        margin-right: 15px;
+    }
+    
      .navbar .logo img {
         height: 50px;            
     }
