@@ -435,6 +435,18 @@ h1, h2, h3 {
     border-top: 1px solid var(--tertiary);   
 }
 
+/*  PAGE HEADER */
+.page-header {
+    background-color: var(--secondary);
+    color: var(--primary);
+    text-align: center;
+    padding: 60px 8%;
+}
+
+.page-header h1 {
+    font-size: 3.2rem;
+    margin: 0 0 10px;
+}
 
 /* RESPONSIVE */
 @media (max-width: 800px) {
@@ -509,5 +521,9 @@ h1, h2, h3 {
         align-items: center;
         text-align: center;
         gap: 30px;
+    }
+
+        .page-header h1 {
+        font-size: 2.4rem;
     }
 }
