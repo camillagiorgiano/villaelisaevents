@@ -639,7 +639,8 @@ h1, h2, h3 {
         flex-direction: column;   
     }
 
-    .contact-form {
+    .contact-form,
+    .map {
         width: 100%;              
     }
 
