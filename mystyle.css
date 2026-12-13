@@ -656,6 +656,32 @@ h1, h2, h3 {
     font-weight: bold;
 }
 
+/*  HOW TO REACH US  */
+.reach-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;   
+    gap: 25px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.reach-box {
+    background-color: var(--secondary);
+    color: var(--primary);
+    padding: 25px 30px;
+}
+
+.reach-box h3 {
+    color: var(--tertiary);
+    margin: 0 0 10px;
+}
+
+.reach-box p {
+    line-height: 1.6;
+    margin: 0;
+}
+
+
 /* RESPONSIVE */
 @media (max-width: 800px) {
     .menu a {
@@ -780,7 +806,8 @@ h1, h2, h3 {
         height: 280px;
     }
 
-    .faq-item {
+    .faq-item,
+    .reach-box {
         padding: 20px;
     }
     
