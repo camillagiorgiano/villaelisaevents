@@ -1,0 +1,57 @@
+---
+title: "Villa Elisa Events"
+subtitle: "Private events on Lake Como"
+author: "Camilla Giorgiano"
+date: 2026-12-14
+date-format: "MMMM YYYY"
+format:
+  revealjs:
+    theme: [simple]
+    css: slides.css
+    footer: "[camillagiorgiano.github.io/villaelisaevents](https://camillagiorgiano.github.io/villaelisaevents)"
+    slide-number: c/t
+    preview-links: auto
+    link-external-newwindow: true
+    transition: fade
+from: markdown+emoji
+---
+
+## The idea
+
+:::: {.columns}
+
+::: {.column width="55%"}
+- A family villa on Lake Como opens its doors to private events
+
+- Weddings, baptisms, birthdays, graduations, wine tastings
+
+- Audience: families and couples looking for an intimate, local venue
+
+- Goal: show the spaces and invite people to ask for information
+:::
+
+::: {.column width="45%"}
+![The garden of the villa](../imgs/garden.jpg){width="70%"}
+:::
+
+::::
+
+---
+
+## From a sketch to a website
+
+:::: {.columns}
+
+::: {.column width="50%"}
+- I started from a hand-drawn layout of the landing page
+
+- Every section of the sketch became a commit
+
+- Commit early and often: the history tells how the site was built
+:::
+
+::: {.column width="50%"}
+![My first sketch](imgs/00-sketch.jpg){width="55%"}
+:::
+
+::::

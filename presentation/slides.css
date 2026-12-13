@@ -1,0 +1,82 @@
+/* COLOR SCHEME */
+:root {
+    --primary: #FAF7F2;
+    --secondary: #1D3F66;
+    --tertiary: #B88C5A;
+}
+
+.reveal {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: var(--secondary);
+}
+
+.reveal-viewport {
+    background-color: var(--primary);
+}
+
+/* TITLES */
+.reveal h1,
+.reveal h2 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: var(--secondary);
+    text-transform: none;
+}
+
+/* DECORATIVE LINE */
+.reveal h2::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 3px;
+    background-color: var(--tertiary);
+    margin-top: 15px;
+}
+
+/* TEXT */
+.reveal .slides {
+    font-size: 0.8em;
+}
+
+.reveal ul li::marker {
+    color: var(--tertiary);
+}
+
+/* IMAGES */
+.reveal img {
+    border: 2px solid var(--tertiary);
+}
+
+/* CAPTIONS */
+.reveal figcaption {
+    font-size: 0.6em;
+    font-style: italic;
+}
+
+/* FOOTER */
+.reveal .footer a {
+    color: var(--secondary);
+}
+
+/* LINKS */
+.reveal a {
+    color: var(--tertiary);
+}
+
+/* TITLE SLIDE */
+#title-slide {
+    background-color: var(--secondary);
+    padding: 60px;
+}
+
+#title-slide .title,
+#title-slide .subtitle,
+#title-slide .quarto-title-author-name,
+#title-slide .date {
+    color: var(--primary);
+}
+
+#title-slide .subtitle {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-style: italic;
+    color: var(--tertiary);
+}
