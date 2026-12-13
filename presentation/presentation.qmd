@@ -1,9 +1,6 @@
 ---
-title: "Villa Elisa Events"
-subtitle: "Private events on Lake Como"
-author: "Camilla Giorgiano"
-date: 2026-12-14
-date-format: "MMMM YYYY"
+pagetitle: "Villa Elisa Events"
+author-meta: "Camilla Giorgiano"
 format:
   revealjs:
     theme: [simple]
@@ -13,14 +10,22 @@ format:
     preview-links: auto
     link-external-newwindow: true
     transition: fade
+    width: 1600
+    height: 900
+    margin: 0
 from: markdown+emoji
+---
+
+## Villa Elisa Events {.cover background-color="#1D3F66"}
+![](../imgs/villa-hero-wide.jpg){.cover-photo .nostretch}
+[Private events on Lake Como]{.cover-subtitle}
+
+[Camilla Giorgiano &middot; December 2026]{.cover-byline}
+
 ---
 
 ## The idea
 
-:::: {.columns}
-
-::: {.column width="55%"}
 - A family villa on Lake Como opens its doors to private events
 
 - Weddings, baptisms, birthdays, graduations, wine tastings
@@ -28,21 +33,14 @@ from: markdown+emoji
 - Audience: families and couples looking for an intimate, local venue
 
 - Goal: show the spaces and invite people to ask for information
-:::
-
-::: {.column width="45%"}
-![The garden of the villa](../imgs/garden.jpg){width="70%"}
-:::
-
-::::
 
 ---
 
-## From a sketch to a website
+## From a sketch to a website {.sketch}
 
 :::: {.columns}
 
-::: {.column width="50%"}
+::: {.column width="55%"}
 - I started from a hand-drawn layout of the landing page
 
 - Every section of the sketch became a commit
@@ -50,8 +48,8 @@ from: markdown+emoji
 - Commit early and often: the history tells how the site was built
 :::
 
-::: {.column width="50%"}
-![My first sketch](imgs/00-sketch.jpg){width="55%"}
+::: {.column width="42%"}
+![My first sketch](imgs/00-sketch.jpg){height="620px"}
 :::
 
 ::::
