@@ -628,6 +628,34 @@ h1, h2, h3 {
     padding-top: 10px;
 }
 
+/*  FAQ  */
+.faq-list {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.faq-item {
+    background-color: white;
+    border-left: 4px solid var(--tertiary);   
+    padding: 20px 30px;
+    margin-bottom: 20px;
+}
+
+.faq-item h3 {
+    font-size: 1.3rem;
+    margin: 0 0 10px;
+}
+
+.faq-item p {
+    line-height: 1.6;
+    margin: 0;
+}
+
+.faq-item a {
+    color: var(--tertiary);
+    font-weight: bold;
+}
+
 /* RESPONSIVE */
 @media (max-width: 800px) {
     .menu a {
@@ -750,6 +778,10 @@ h1, h2, h3 {
 
     .event-photo {
         height: 280px;
+    }
+
+    .faq-item {
+        padding: 20px;
     }
     
 }
