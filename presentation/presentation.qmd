@@ -375,3 +375,165 @@ function sendForm(event) {
 :::
 
 ::::
+
+---
+
+## Part 2 {.divider background-color="#1D3F66"}
+
+Three new pages
+
+[Lake Como Guide · Our First Events · FAQ]{.divider-pages}
+
+---
+
+## Step 9 · Same navbar and footer {.step}
+
+:::: {.columns}
+
+::: {.column width="40%"}
+- Each new page copies the navbar and the footer
+- Menu links go back to the landing page sections
+- The Discover menu links Home and the other pages
+- A blue `page-header` shows the title of each page
+:::
+
+::: {.column width="60%"}
+```html
+<a href="index.html#villa">The Villa</a>
+<a href="index.html#spaces">Spaces</a>
+...
+<div class="dropdown-content">
+    <a href="index.html">Home</a>
+    <a href="first-events.html">Our First Events</a>
+    <a href="faq.html">FAQ</a>
+</div>
+```
+
+```css
+.page-header {
+    background-color: var(--secondary);
+    color: var(--primary);
+    text-align: center;
+    padding: 60px 8%;
+}
+```
+:::
+
+::::
+
+---
+
+## Step 10 · Lake Como Guide {.step}
+
+:::: {.columns}
+
+::: {.column width="42%"}
+- Six places near the villa, each one an `article` card
+- Each card: photo, name, type of place and a link
+- External links open in a new tab with `target="_blank"`
+- The Greenway walk: a map and four key facts in a 4-column grid
+:::
+
+::: {.column width="58%"}
+```html
+<article class="place-card">
+    <img src="imgs/guide-villa-carlotta.jpg"
+         alt="...">
+    <div class="place-text">
+        <h3>Villa Carlotta</h3>
+        ...
+        <a href="https://www.villacarlotta.it/en/"
+           target="_blank" rel="noopener">...</a>
+    </div>
+</article>
+```
+
+```css
+.guide-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 30px;
+    ...
+}
+.place-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+```
+:::
+
+::::
+
+---
+
+## Step 11 · Our First Events {.step}
+
+:::: {.columns}
+
+::: {.column width="68%"}
+- Five small events held before the opening
+- Each event is an `article`: photo and text side by side with Flexbox
+- Zig-zag: the class `reverse` swaps photo and text on every second row
+
+```html
+<article class="event-row">...</article>
+<article class="event-row reverse">...</article>
+```
+
+```css
+.event-row {
+    display: flex;
+    ...
+}
+.event-row.reverse {
+    flex-direction: row-reverse;
+}
+```
+:::
+
+::: {.column width="32%"}
+![The zig-zag layout](imgs/13-first-events-zigzag.jpg){height="560px"}
+:::
+
+::::
+
+---
+
+## Step 12 · The FAQ page {.step}
+
+:::: {.columns}
+
+::: {.column width="45%"}
+- Six frequent questions, each one in its own `article`
+- A gold line on the left of every question with `border-left`
+- How to reach us: four blue boxes in a 2-column grid
+- "Get directions" opens Google Maps in a new tab
+:::
+
+::: {.column width="55%"}
+```html
+<article class="faq-item">
+    <h3>What happens if it rains?</h3>
+    <p>...</p>
+</article>
+```
+
+```css
+.faq-item {
+    background-color: white;
+    border-left: 4px solid var(--tertiary);
+    padding: 20px 30px;
+    margin-bottom: 20px;
+}
+.reach-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    ...
+}
+```
+:::
+
+::::
+

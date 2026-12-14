@@ -225,3 +225,15 @@
     color: var(--secondary);
 }
 
+
+.reveal .divider .divider-pages {
+    font-family: Verdana, sans-serif;
+    font-size: 0.4em;
+    font-style: italic;
+    color: var(--tertiary);
+}
+
+
+.below-code {
+    margin-top: 25px;
+}
