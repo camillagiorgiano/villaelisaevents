@@ -134,3 +134,244 @@ The landing page
 :::
 
 ::::
+
+---
+
+## Step 2 · Hero and colour palette {.step}
+
+:::: {.columns}
+
+::: {.column width="50%"}
+- First try: text on top of the photo, not easy to read
+- Final version: photo on top, blue block with the title below
+- Three colours taken from Lake Como, saved as CSS variables
+
+```css
+:root {
+    --primary: #FAF7F2;
+    --secondary: #1D3F66;
+    --tertiary: #B88C5A;
+}
+```
+:::
+
+::: {.column width="50%"}
+![Before: text on the photo](imgs/04-hero-before.jpg){height="240px"}
+
+![After: photo and blue block](imgs/05-hero-after.jpg){height="240px"}
+:::
+
+::::
+
+---
+
+## Step 3 · Navigation and dropdown {.step}
+
+:::: {.columns}
+
+::: {.column width="40%"}
+- Flexbox puts the logo on the left and the menu on the right
+- The "Discover" menu opens with CSS only, no JavaScript
+- The menu links jump to the sections of the page
+:::
+
+::: {.column width="60%"}
+```html
+<div class="dropdown">
+    <button class="dropbtn">Discover &#9662;</button>
+    <div class="dropdown-content">
+        <a href="lake-como.html">Lake Como Guide</a>
+        <a href="first-events.html">Our First Events</a>
+        <a href="faq.html">FAQ</a>
+    </div>
+</div>
+```
+
+```css
+.dropdown-content {
+    display: none;
+    position: absolute;
+    ...
+}
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+```
+:::
+
+::::
+
+---
+
+## Step 4 · The Spaces carousel {.step}
+
+:::: {.columns}
+
+::: {.column width="35%"}
+- Each space is a `figure` with a `figcaption`
+- Three photos are visible at the same time
+- The arrows call a JavaScript function that moves the gallery
+:::
+
+::: {.column width="65%"}
+```css
+.gallery {
+    display: flex;
+    gap: 20px;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+.space {
+    flex: 0 0 calc((100% - 40px) / 3);
+    margin: 0;
+}
+```
+
+```js
+function scrollGallery(direction) {
+    let gallery = document.getElementById('gallery');
+    let step =
+        gallery.querySelector('.space').offsetWidth + 20;
+    gallery.scrollLeft =
+        gallery.scrollLeft + (direction * step);
+}
+```
+:::
+
+::::
+
+---
+
+## Step 5 · The Our Events grid {.step}
+
+:::: {.columns}
+
+::: {.column width="55%"}
+- Six `article` cards: icon, title, text and guests
+- CSS Grid puts the cards in three equal columns
+
+```html
+<article class="event-card">
+    <img src="imgs/icon-wedding.png"
+         alt="Wedding rings icon"
+         class="icon">
+    <h3>Weddings</h3>
+    ...
+</article>
+```
+
+```css
+.events-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 30px;
+    ...
+}
+```
+:::
+
+::: {.column width="45%"}
+![The Our Events section](imgs/08-events-option-b.jpg){height="420px"}
+:::
+
+::::
+
+---
+
+## Step 6 · Family and Contact us {.step}
+
+:::: {.columns}
+
+::: {.column width="35%"}
+- Photo and text side by side with Flexbox
+- A form with `label for`, required fields and a `select`
+- JavaScript shows a thank-you message
+:::
+
+::: {.column width="65%"}
+```html
+<label for="email">Email</label>
+<input type="email" id="email" name="email" required>
+```
+
+```js
+function sendForm(event) {
+    event.preventDefault();
+    let name = document.getElementById('name').value;
+    document.getElementById('form-message').textContent =
+        'Thank you, ' + name +
+        '! We will contact you soon.';
+    document.getElementById('contact-form').reset();
+}
+```
+:::
+
+::::
+
+---
+
+## Step 7 · Footer {.step}
+
+:::: {.columns}
+
+::: {.column width="40%"}
+- Light version of the logo
+- Contacts and links to every section
+- Three columns side by side with Flexbox
+:::
+
+::: {.column width="60%"}
+```html
+<div class="footer-col">
+    <h3>Explore</h3>
+    <p><a href="#villa">The Villa</a></p>
+    <p><a href="#spaces">Spaces</a></p>
+    ...
+</div>
+```
+
+```css
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    ...
+}
+```
+:::
+
+::::
+
+---
+
+## Step 8 · Responsive design {.step}
+
+:::: {.columns}
+
+::: {.column width="50%"}
+- One media query for screens up to 800px
+- Grids and side-by-side blocks become one column
+
+```css
+@media (max-width: 800px) {
+    .menu a { display: none; }
+    ...
+    .space { flex: 0 0 100%; }
+    ...
+    .events-grid {
+        grid-template-columns: 1fr;
+    }
+    .about-content { flex-direction: column; }
+}
+```
+:::
+
+::: {.column width="25%"}
+![The Discover menu](imgs/10-phone-menu.jpg){height="400px"}
+:::
+
+::: {.column width="25%"}
+![The footer](imgs/09-phone-footer.jpg){height="400px"}
+:::
+
+::::

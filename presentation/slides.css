@@ -213,3 +213,15 @@
     color: var(--primary);   
     font-size: 0.8em;
 }
+
+/* CODE BLOCKS */
+.reveal pre {
+    font-size: 0.5em;
+    border-left: 4px solid var(--tertiary);
+    box-shadow: none;
+}
+
+.reveal .step code {
+    color: var(--secondary);
+}
+
