@@ -130,6 +130,7 @@ h1, h2, h3 {
     font-style: italic;
     font-size: 1.6rem;
     line-height: 1.6;
+    font-weight: normal;
 }
 
 .salutation {
@@ -733,7 +734,7 @@ h1, h2, h3 {
         margin-right: 10px;
     }
 
-     .navbar .logo img {
+    .navbar .logo img {
         height: 50px;            
     }
 
@@ -759,6 +760,7 @@ h1, h2, h3 {
 
     .subtitle {
         font-size: 1.3rem;
+        font-weight: normal;
     }
 
     .events-grid {
@@ -798,7 +800,7 @@ h1, h2, h3 {
         gap: 30px;
     }
 
-        .page-header h1 {
+    .page-header h1 {
         font-size: 2.4rem;
     }
 

@@ -537,7 +537,7 @@ Three new pages
 ::: {.column width="38%"}
 ![](imgs/18-cookie-prompt.jpg){width="100%"}
 
-- SetCookie: 30 days
+- `setCookie`: 30 days
 - `setTimeout`: page first
 - Next visit: "Welcome back!"
 :::
@@ -641,7 +641,7 @@ setTimeout(checkCookie, 1500);
 - **Course materials:** learn-web by ale66 (Web Communication)
 - **Code examples:** the contact form follows the w3schools example of `label for` linked to the `id` of the field
 - **Maps:** Google Maps for the map and the "Get directions" links
-- **Lake Como Guide:** information from the official websites of each place
+- **Lake Como Guide:** photos and Greenway map found online; information from the official websites
 - **Slides:** made with Quarto and Reveal.js
 
 ---
@@ -650,8 +650,8 @@ setTimeout(checkCookie, 1500);
 
 I used Claude (Anthropic) as a helper. I studied and tested every part, and I can explain all the code.
 
-- **Logo:** three logo proposals; I chose the one with the roof of the villa
-- **Icons:** the six gold icons of Our Events
+- **Logo and icons:** - **Logo and icons:** three logo proposals (I chose the roof of the villa) and the six gold icons
+- **Cookie:** help to adapt the course example and to add `setTimeout`
 - **Error correction:** help to find bugs and understand the error messages
 - **Carousel:** the JavaScript of the Spaces carousel on the landing page
 - **Contact form:** part of the JavaScript (`preventDefault`, `reset`)
