@@ -618,6 +618,104 @@
 <span id="cb20-11"><a href="" aria-label="11"></a>    ...</span>
 <span id="cb20-12"><a href="" aria-label="12"></a>}</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div></div>
+</section>
+<section id="long-term-plans" class="slide level2 step">
+<h2>Long-term plans</h2>
+<p>My family would really like to open the villa to private events but some practical problems still have to be solved.</p>
+<p>When the business starts, the website will grow with it:</p>
+<ul>
+<li>A real contact form, connected to our email, instead of the thank-you message only</li>
+<li>A calendar with the available dates</li>
+<li>Photos of the first real weddings and parties, in place of the icons</li>
+<li>An Italian version of the site</li>
+</ul>
+</section>
+<section id="social-web-presence" class="slide level2 step">
+<h2>Social web presence</h2>
+<p>Villa Elisa has not yet Instagram, Facebook or WhatsApp accounts. I did not want to put fake links on the site: for now the footer shows only an email.</p>
+<p>When we open, we plan to create:</p>
+<ul>
+<li><strong>Instagram:</strong> photos of the villa and stories during the events</li>
+<li><strong>Facebook:</strong> a page for local community</li>
+<li><strong>WhatsApp Business:</strong> quick answers</li>
+<li><strong>Mailing list:</strong> a newsletter</li>
+</ul>
+</section>
+<section id="lessons-learnt-the-landing-page" class="slide level2 step lessons">
+<h2>Lessons learnt · The landing page</h2>
+<div class="columns">
+<div class="column" style="width:58%;">
+<ul>
+<li><strong>My first commit said “nothing to commit”.</strong> The terminal was in another folder: now I use the terminal inside VS Code.</li>
+<li><strong>The page showed “!DOCTYPE html&gt;”.</strong> One missing <code>&lt;</code> on the first line breaks the page.</li>
+<li><strong>The vertical hero photo was always cut.</strong> With <code>background-size: cover</code> I needed a wide photo, so I cropped it.</li>
+<li><strong>The carousel arrows did nothing.</strong> The JS looked for <code>.gallery-item</code>, the HTML used <code>.space</code>: the browser Console showed the error.</li>
+</ul>
+</div><div class="column" style="width:42%;">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="imgs/14-doctype-error.jpg" height="230"></p>
+<figcaption>The missing &lt; on the first line</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="imgs/15-hero-photo-cut.jpg" height="230"></p>
+<figcaption>The hero photo cut by cover</figcaption>
+</figure>
+</div>
+</div></div>
+</section>
+<section id="lessons-learnt-phone-and-pages" class="slide level2 step lessons">
+<h2>Lessons learnt · Phone and pages</h2>
+<div class="columns">
+<div class="column" style="width:60%;">
+<ul>
+<li><strong>The events grid was too narrow on the phone.</strong> In the media query I wrote <code>1fr 1fr</code>: one card per row needs <code>1fr</code>.</li>
+<li><strong>The map was tiny on the phone.</strong> <code>min-height: 300%</code> does not work there, <code>300px</code> does.</li>
+<li><strong>The Discover menu disappeared on the phone.</strong> I had hidden the whole menu: now I hide only the section links.</li>
+<li><strong>The menu links of the new pages.</strong> From another page <code>#villa</code> does not work: I need <code>index.html#villa</code>.</li>
+</ul>
+</div><div class="column" style="width:20%;">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="imgs/16-phone-events-grid.jpg" height="460"></p>
+<figcaption>Events grid</figcaption>
+</figure>
+</div>
+</div><div class="column" style="width:20%;">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="imgs/17-phone-map.jpg" height="460"></p>
+<figcaption>The map</figcaption>
+</figure>
+</div>
+</div></div>
+</section>
+<section id="credits" class="slide level2 step">
+<h2>Credits</h2>
+<ul>
+<li><strong>Photos:</strong> my family’s photos of the villa and of our first events</li>
+<li><strong>Course materials:</strong> learn-web by ale66 (Web Communication)</li>
+<li><strong>Code examples:</strong> the contact form follows the w3schools example of <code>label for</code> linked to the <code>id</code> of the field</li>
+<li><strong>Maps:</strong> Google Maps for the map and the “Get directions” links</li>
+<li><strong>Lake Como Guide:</strong> information from the official websites of each place</li>
+<li><strong>Slides:</strong> made with Quarto and Reveal.js</li>
+</ul>
+</section>
+<section id="ai-use" class="slide level2 step lessons">
+<h2>AI use</h2>
+<p>I used Claude (Anthropic) as a helper. I studied and tested every part, and I can explain all the code.</p>
+<ul>
+<li><strong>Logo:</strong> three logo proposals; I chose the one with the roof of the villa</li>
+<li><strong>Icons:</strong> the six gold icons of Our Events</li>
+<li><strong>Error correction:</strong> help to find bugs and understand the error messages</li>
+<li><strong>Carousel:</strong> the JavaScript of the Spaces carousel on the landing page</li>
+<li><strong>Contact form:</strong> part of the JavaScript (<code>preventDefault</code>, <code>reset</code>)</li>
+<li><strong>Texts:</strong> help to rewrite in English the text of A Family Business</li>
+<li><strong>First draft:</strong> a draft of the landing page based on my sketch, used as a guide to rebuild it section by section</li>
+<li><strong>This presentation:</strong> help with the Quarto setup, the slide CSS and the columns with <code>:::: {.columns}</code>. Steps and screenshots are mine</li>
+</ul>
 
 </section>
     </div>

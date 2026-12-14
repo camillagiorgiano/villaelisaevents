@@ -537,3 +537,98 @@ Three new pages
 
 ::::
 
+---
+
+## Long-term plans {.step}
+
+My family would really like to open the villa to private events but some practical problems still have to be solved. 
+
+When the business starts, the website will grow with it:
+
+- A real contact form, connected to our email, instead of the thank-you message only
+- A calendar with the available dates
+- Photos of the first real weddings and parties, in place of the icons
+- An Italian version of the site 
+
+---
+
+## Social web presence {.step}
+
+Villa Elisa has not yet Instagram, Facebook or WhatsApp accounts. I did not want to put fake links on the site: for now the footer shows only an email.
+
+When we open, we plan to create:
+
+- **Instagram:** photos of the villa and stories during the events
+- **Facebook:** a page for local community
+- **WhatsApp Business:** quick answers 
+- **Mailing list:** a newsletter 
+
+---
+
+## Lessons learnt · The landing page {.step .lessons}
+
+:::: {.columns}
+
+::: {.column width="58%"}
+- **My first commit said "nothing to commit".** The terminal was in another folder: now I use the terminal inside VS Code.
+- **The page showed "!DOCTYPE html>".** One missing `<` on the first line breaks the page.
+- **The vertical hero photo was always cut.** With `background-size: cover` I needed a wide photo, so I cropped it.
+- **The carousel arrows did nothing.** The JS looked for `.gallery-item`, the HTML used `.space`: the browser Console showed the error.
+:::
+
+::: {.column width="42%"}
+![The missing < on the first line](imgs/14-doctype-error.jpg){height="230px"}
+
+![The hero photo cut by cover](imgs/15-hero-photo-cut.jpg){height="230px"}
+:::
+
+::::
+
+---
+
+## Lessons learnt · Phone and pages {.step .lessons}
+
+:::: {.columns}
+
+::: {.column width="60%"}
+- **The events grid was too narrow on the phone.** In the media query I wrote `1fr 1fr`: one card per row needs `1fr`.
+- **The map was tiny on the phone.** `min-height: 300%` does not work there, `300px` does.
+- **The Discover menu disappeared on the phone.** I had hidden the whole menu: now I hide only the section links.
+- **The menu links of the new pages.** From another page `#villa` does not work: I need `index.html#villa`.
+:::
+
+::: {.column width="20%"}
+![Events grid](imgs/16-phone-events-grid.jpg){height="460px"}
+:::
+
+::: {.column width="20%"}
+![The map](imgs/17-phone-map.jpg){height="460px"}
+:::
+
+::::
+
+---
+
+## Credits {.step}
+
+- **Photos:** my family's photos of the villa and of our first events
+- **Course materials:** learn-web by ale66 (Web Communication)
+- **Code examples:** the contact form follows the w3schools example of `label for` linked to the `id` of the field
+- **Maps:** Google Maps for the map and the "Get directions" links
+- **Lake Como Guide:** information from the official websites of each place
+- **Slides:** made with Quarto and Reveal.js
+
+---
+
+## AI use {.step .lessons}
+
+I used Claude (Anthropic) as a helper. I studied and tested every part, and I can explain all the code.
+
+- **Logo:** three logo proposals; I chose the one with the roof of the villa
+- **Icons:** the six gold icons of Our Events
+- **Error correction:** help to find bugs and understand the error messages
+- **Carousel:** the JavaScript of the Spaces carousel on the landing page
+- **Contact form:** part of the JavaScript (`preventDefault`, `reset`)
+- **Texts:** help to rewrite in English the text of A Family Business
+- **First draft:** a draft of the landing page based on my sketch, used as a guide to rebuild it section by section
+- **This presentation:** help with the Quarto setup, the slide CSS and the columns with `:::: {.columns}`. Steps and screenshots are mine

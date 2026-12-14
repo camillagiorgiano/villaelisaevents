@@ -34,7 +34,7 @@
 
 /* SPACE AROUND THE CONTENT */
 .reveal .slides section.slide {
-    padding: 90px 180px 0;
+    padding: 90px 180px 0 120px;
     box-sizing: border-box;
 }
 
@@ -225,7 +225,6 @@
     color: var(--secondary);
 }
 
-
 .reveal .divider .divider-pages {
     font-family: Verdana, sans-serif;
     font-size: 0.4em;
@@ -233,7 +232,15 @@
     color: var(--tertiary);
 }
 
-
 .below-code {
     margin-top: 25px;
+}
+
+/* LESSONS LEARNT */
+.reveal .lessons ul {
+    font-size: 0.7em;
+}
+
+.reveal .lessons li {
+    margin-bottom: 15px;
 }
