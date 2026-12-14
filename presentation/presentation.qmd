@@ -68,6 +68,8 @@ from: markdown+emoji
 :::
 
 [Part 1]{.map-note}
+
+[**Built with:** HTML5 · CSS3 · JavaScript · Git · GitHub Pages · VS Code · Quarto]{style="font-size: 0.6em; line-height: 1.4;"}
 :::
 
 ::: {.column width="10%"}
@@ -99,15 +101,6 @@ from: markdown+emoji
 :::
 
 ::::
-
----
-
-## Technology used
-- HTML5
-- CSS3
-- JavaScript
-- Git, GitHub and GitHub Pages
-- VS Code, Quarto and Reveal.js
 
 ---
 
@@ -537,31 +530,64 @@ Three new pages
 
 ::::
 
----
+## Step 13 · The welcome cookie {.step}
 
-## Long-term plans {.step}
+:::: {.columns}
 
-My family would really like to open the villa to private events but some practical problems still have to be solved. 
+::: {.column width="38%"}
+![](imgs/18-cookie-prompt.jpg){width="100%"}
 
-When the business starts, the website will grow with it:
+- SetCookie: 30 days
+- `setTimeout`: page first
+- Next visit: "Welcome back!"
+:::
 
-- A real contact form, connected to our email, instead of the thank-you message only
-- A calendar with the available dates
-- Photos of the first real weddings and parties, in place of the icons
-- An Italian version of the site 
+::: {.column width="62%"}
+```js
+function checkCookie() {
+  let user = getCookie("username");
+  if (user != "") {
+    document.getElementById('salutation')
+      .textContent = 'Welcome back, ' + user + '!';
+  } else {
+    user = prompt("Welcome to Villa Elisa! ...", "");
+    if (user != "" && user != null) {
+      setCookie("username", user, 30);
+      document.getElementById('salutation')
+        .textContent = 'Welcome, ' + user + '!';
+    }
+  }
+}
 
----
+setTimeout(checkCookie, 1500);
+```
+:::
 
-## Social web presence {.step}
+::::
 
-Villa Elisa has not yet Instagram, Facebook or WhatsApp accounts. I did not want to put fake links on the site: for now the footer shows only an email.
+## Next steps {.step}
 
-When we open, we plan to create:
+:::: {.columns}
 
-- **Instagram:** photos of the villa and stories during the events
-- **Facebook:** a page for local community
-- **WhatsApp Business:** quick answers 
-- **Mailing list:** a newsletter 
+::: {.column width="50%"}
+**The website, after the opening**
+
+- Contact form connected to our email
+- Calendar with the free dates
+- Photos of the first real events
+- An Italian version
+:::
+
+::: {.column width="50%"}
+**Social web presence (no fake links for now)**
+
+- Instagram: photos and stories
+- Facebook: local community
+- WhatsApp Business: quick answers
+- Mailing list: a newsletter
+:::
+
+::::
 
 ---
 

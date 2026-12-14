@@ -242,6 +242,7 @@
 <p><span class="map-small">Hero · The Villa · Spaces · Events · Family · Contact · Footer</span></p>
 </div>
 <p><span class="map-note">Part 1</span></p>
+<p><span style="font-size: 0.6em; line-height: 1.4;"><strong>Built with:</strong> HTML5 · CSS3 · JavaScript · Git · GitHub Pages · VS Code · Quarto</span></p>
 </div><div class="column" style="width:10%;">
 <div class="map-arrow">
 <p>→</p>
@@ -261,16 +262,6 @@
 </div>
 <p><span class="map-note">Part 2 · linked from the Discover menu</span></p>
 </div></div>
-</section>
-<section id="technology-used" class="slide level2">
-<h2>Technology used</h2>
-<ul>
-<li>HTML5</li>
-<li>CSS3</li>
-<li>JavaScript</li>
-<li>Git, GitHub and GitHub Pages</li>
-<li>VS Code, Quarto and Reveal.js</li>
-</ul>
 </section>
 <section id="part-1" class="slide level2 divider" data-background-color="#1D3F66">
 <h2>Part 1</h2>
@@ -619,27 +610,55 @@
 <span id="cb20-12"><a href="" aria-label="12"></a>}</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div></div>
 </section>
-<section id="long-term-plans" class="slide level2 step">
-<h2>Long-term plans</h2>
-<p>My family would really like to open the villa to private events but some practical problems still have to be solved.</p>
-<p>When the business starts, the website will grow with it:</p>
+<section id="step-13-the-welcome-cookie" class="slide level2 step">
+<h2>Step 13 · The welcome cookie</h2>
+<div class="columns">
+<div class="column" style="width:38%;">
+<p><img data-src="imgs/18-cookie-prompt.jpg" style="width:100.0%"></p>
 <ul>
-<li>A real contact form, connected to our email, instead of the thank-you message only</li>
-<li>A calendar with the available dates</li>
-<li>Photos of the first real weddings and parties, in place of the icons</li>
-<li>An Italian version of the site</li>
+<li>SetCookie: 30 days</li>
+<li><code>setTimeout</code>: page first</li>
+<li>Next visit: “Welcome back!”</li>
 </ul>
+</div><div class="column" style="width:62%;">
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb21"><pre class="sourceCode numberSource js number-lines code-with-copy"><code class="sourceCode javascript"><span id="cb21-1"><a href="" aria-label="1"></a><span class="kw">function</span> <span class="fu">checkCookie</span>() {</span>
+<span id="cb21-2"><a href="" aria-label="2"></a>  <span class="kw">let</span> user <span class="op">=</span> <span class="fu">getCookie</span>(<span class="st">"username"</span>)<span class="op">;</span></span>
+<span id="cb21-3"><a href="" aria-label="3"></a>  <span class="cf">if</span> (user <span class="op">!=</span> <span class="st">""</span>) {</span>
+<span id="cb21-4"><a href="" aria-label="4"></a>    <span class="bu">document</span><span class="op">.</span><span class="fu">getElementById</span>(<span class="st">'salutation'</span>)</span>
+<span id="cb21-5"><a href="" aria-label="5"></a>      <span class="op">.</span><span class="at">textContent</span> <span class="op">=</span> <span class="st">'Welcome back, '</span> <span class="op">+</span> user <span class="op">+</span> <span class="st">'!'</span><span class="op">;</span></span>
+<span id="cb21-6"><a href="" aria-label="6"></a>  } <span class="cf">else</span> {</span>
+<span id="cb21-7"><a href="" aria-label="7"></a>    user <span class="op">=</span> <span class="fu">prompt</span>(<span class="st">"Welcome to Villa Elisa! ..."</span><span class="op">,</span> <span class="st">""</span>)<span class="op">;</span></span>
+<span id="cb21-8"><a href="" aria-label="8"></a>    <span class="cf">if</span> (user <span class="op">!=</span> <span class="st">""</span> <span class="op">&amp;&amp;</span> user <span class="op">!=</span> <span class="kw">null</span>) {</span>
+<span id="cb21-9"><a href="" aria-label="9"></a>      <span class="fu">setCookie</span>(<span class="st">"username"</span><span class="op">,</span> user<span class="op">,</span> <span class="dv">30</span>)<span class="op">;</span></span>
+<span id="cb21-10"><a href="" aria-label="10"></a>      <span class="bu">document</span><span class="op">.</span><span class="fu">getElementById</span>(<span class="st">'salutation'</span>)</span>
+<span id="cb21-11"><a href="" aria-label="11"></a>        <span class="op">.</span><span class="at">textContent</span> <span class="op">=</span> <span class="st">'Welcome, '</span> <span class="op">+</span> user <span class="op">+</span> <span class="st">'!'</span><span class="op">;</span></span>
+<span id="cb21-12"><a href="" aria-label="12"></a>    }</span>
+<span id="cb21-13"><a href="" aria-label="13"></a>  }</span>
+<span id="cb21-14"><a href="" aria-label="14"></a>}</span>
+<span id="cb21-15"><a href="" aria-label="15"></a></span>
+<span id="cb21-16"><a href="" aria-label="16"></a><span class="pp">setTimeout</span>(checkCookie<span class="op">,</span> <span class="dv">1500</span>)<span class="op">;</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div></div>
 </section>
-<section id="social-web-presence" class="slide level2 step">
-<h2>Social web presence</h2>
-<p>Villa Elisa has not yet Instagram, Facebook or WhatsApp accounts. I did not want to put fake links on the site: for now the footer shows only an email.</p>
-<p>When we open, we plan to create:</p>
+<section id="next-steps" class="slide level2 step">
+<h2>Next steps</h2>
+<div class="columns">
+<div class="column" style="width:50%;">
+<p><strong>The website, after the opening</strong></p>
 <ul>
-<li><strong>Instagram:</strong> photos of the villa and stories during the events</li>
-<li><strong>Facebook:</strong> a page for local community</li>
-<li><strong>WhatsApp Business:</strong> quick answers</li>
-<li><strong>Mailing list:</strong> a newsletter</li>
+<li>Contact form connected to our email</li>
+<li>Calendar with the free dates</li>
+<li>Photos of the first real events</li>
+<li>An Italian version</li>
 </ul>
+</div><div class="column" style="width:50%;">
+<p><strong>Social web presence (no fake links for now)</strong></p>
+<ul>
+<li>Instagram: photos and stories</li>
+<li>Facebook: local community</li>
+<li>WhatsApp Business: quick answers</li>
+<li>Mailing list: a newsletter</li>
+</ul>
+</div></div>
 </section>
 <section id="lessons-learnt-the-landing-page" class="slide level2 step lessons">
 <h2>Lessons learnt · The landing page</h2>
