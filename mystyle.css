@@ -48,6 +48,9 @@ h1, h2, h3 {
     color: var(--secondary);
     text-decoration: none;
     margin-left: 25px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 0.85rem;
 }
 
 .navbar a:hover,
@@ -78,7 +81,6 @@ h1, h2, h3 {
     background: none;
     border: none;
     font-family: inherit;
-    font-size: inherit;
     cursor: pointer;
 }
 
@@ -128,6 +130,12 @@ h1, h2, h3 {
     font-style: italic;
     font-size: 1.6rem;
     line-height: 1.6;
+}
+
+.salutation {
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 1.2rem;
 }
 
 .opening {
@@ -664,10 +672,18 @@ h1, h2, h3 {
     font-weight: bold;
 }
 
+.faq {
+    padding-bottom: 30px;
+}
+
 /*  HOW TO REACH US  */
+.reach {
+    padding-top: 30px;
+}
+
 .reach-grid {
     display: grid;
-    grid-template-columns: 1fr;   
+    grid-template-columns: 1fr 1fr;   
     gap: 25px;
     max-width: 900px;
     margin: 0 auto;
@@ -812,6 +828,10 @@ h1, h2, h3 {
 
     .event-photo {
         height: 280px;
+    }
+
+    .reach-grid {
+        grid-template-columns: 1fr;
     }
 
     .faq-item,
