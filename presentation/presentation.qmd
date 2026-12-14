@@ -648,7 +648,7 @@ setTimeout(checkCookie, 1500);
 
 ## AI use {.step .lessons}
 
-I used Claude (Anthropic) as a helper. I studied and tested every part, and I can explain all the code.
+I used Claude (Anthropic) as a helper. I studied and tested every part. 
 
 - **Logo and icons:** - **Logo and icons:** three logo proposals (I chose the roof of the villa) and the six gold icons
 - **Cookie:** help to adapt the course example and to add `setTimeout`
