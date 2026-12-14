@@ -60,7 +60,6 @@ h1, h2, h3 {
 }
 
 .navbar .logo img {
-    margin-left: 0;
     height: 70px;
     display: block;
 }
@@ -168,18 +167,18 @@ h1, h2, h3 {
     padding-bottom: 30px;
 }
 
-.spaces {
-    padding-top: 30px;      
-}
-
 .intro p {
-    font-family : Georgia, serif;
-    font-style : italic;
-    font-size : 1.3rem;
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 1.3rem;
     line-height: 1.8;
 }
 
 /* THE SPACES */
+.spaces {
+    padding-top: 30px;      
+}
+
 .carousel {
     display: flex;
     align-items: center;     
@@ -262,7 +261,6 @@ h1, h2, h3 {
 }
 
 .event-card h3 {
-    font-family: Georgia, serif;
     color: var(--tertiary);
     font-size: 1.6rem;
     margin: 5px 0 10px;
@@ -318,7 +316,6 @@ h1, h2, h3 {
 }
 
 .about-text h3 {
-    font-family: Georgia, serif;
     color: var(--tertiary);
     font-size: 1.3rem;
     margin: 25px 0 5px;
@@ -410,7 +407,6 @@ h1, h2, h3 {
 }
 
 .footer-col h3 {
-    font-family: Georgia, serif;
     color: var(--tertiary);
     margin: 0 0 15px;
 }
@@ -671,7 +667,7 @@ h1, h2, h3 {
 /*  HOW TO REACH US  */
 .reach-grid {
     display: grid;
-    grid-template-columns: 1fr 1fr;   
+    grid-template-columns: 1fr;   
     gap: 25px;
     max-width: 900px;
     margin: 0 auto;
