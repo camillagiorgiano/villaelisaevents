@@ -76,12 +76,97 @@
 
 /* SKETCH SLIDE*/
 .reveal .slides section.sketch {
+    padding-top: 40px;
     padding-right: 60px;
 }
 
 .reveal .sketch figure {
     width: fit-content;
     margin: 0 0 0 auto;
+}
+
+/* SITE MAP */
+.map-box {
+    border: 2px solid var(--tertiary);
+    background-color: white;
+    padding: 10px 25px;
+    margin-bottom: 20px;
+    text-align: center;
+    font-size: 0.8em;
+}
+
+.map-box p {
+    margin: 5px 0;
+}
+
+/* BLUE BOX LANDING */
+.map-main {
+    background-color: var(--secondary);
+    color: var(--primary);
+    margin-top: 80px;
+    padding: 30px;
+}
+
+.map-main strong {
+    color: var(--primary);
+    font-size: 1.2em;
+}
+
+/* FILE NAMES */
+.reveal .map-box .map-file {
+    font-size: 0.7em;
+    font-style: italic;
+}
+
+.reveal .map-main .map-small {
+    font-size: 0.65em;
+    font-style: italic;
+    color: var(--primary);
+}
+
+.map-arrow {
+    font-size: 2.5em;
+    color: var(--tertiary);
+    text-align: center;
+    margin-top: 170px;
+}
+
+.map-note {
+    font-size: 0.5em;
+    font-style: italic;
+    color: var(--tertiary);
+}
+
+/* PART DIVIDER */
+.reveal .slides section.divider {
+    padding-top: 300px;
+    color: var(--primary);
+}
+
+.reveal .divider h2 {
+    color: var(--primary);
+    font-size: 1.4em;
+}
+
+.reveal .divider p {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 2.2em;
+    color: var(--primary);
+}
+
+/* STEP SLIDES */
+.reveal .slides section.step {
+    padding-top: 40px;
+    padding-right: 60px;
+}
+
+.reveal .step ul {
+    font-size: 0.85em;
+}
+
+
+.reveal .step .quarto-figure {
+    margin-bottom: 15px;
 }
 
 /* COVER */

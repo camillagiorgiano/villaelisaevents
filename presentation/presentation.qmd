@@ -49,7 +49,88 @@ from: markdown+emoji
 :::
 
 ::: {.column width="42%"}
-![My first sketch](imgs/00-sketch.jpg){height="620px"}
+![My first sketch](imgs/00-sketch.jpg){height="600px"}
+:::
+
+::::
+
+## How the site is organised
+
+:::: {.columns}
+
+::: {.column width="45%"}
+::: {.map-box .map-main}
+**Landing page**
+
+[index.html]{.map-file}
+
+[Hero · The Villa · Spaces · Events · Family · Contact · Footer]{.map-small}
+:::
+
+[Part 1]{.map-note}
+:::
+
+::: {.column width="10%"}
+::: {.map-arrow}
+&rarr;
+:::
+:::
+
+::: {.column width="45%"}
+::: {.map-box}
+**Lake Como Guide**
+
+[lake-como.html]{.map-file}
+:::
+
+::: {.map-box}
+**Our First Events**
+
+[first-events.html]{.map-file}
+:::
+
+::: {.map-box}
+**FAQ**
+
+[faq.html]{.map-file}
+:::
+
+[Part 2 · linked from the Discover menu]{.map-note}
+:::
+
+::::
+
+---
+
+## Technology used
+- HTML5
+- CSS3
+- JavaScript
+- Git, GitHub and GitHub Pages
+- VS Code, Quarto and Reveal.js
+
+---
+
+## Part 1 {.divider background-color="#1D3F66"}
+The landing page
+
+---
+
+## Step 1 · Setting up the repository {.step}
+
+:::: {.columns}
+::: {.column width="45%"}
+
+- Created the repository on GitHub with README and MIT licence
+- Cloned it and created the folder structure in VS Code
+- My first commit said "nothing to commit": the terminal was in another folder
+- Git does not track empty folders
+:::
+
+::: {.column width="55%"}
+![My folder structure in VS Code](imgs/02-folder-structure.png){height="250px"}
+
+![The terminal: nothing to commit](imgs/03-nothing-to-commit.png){height="250px"}
 :::
 
 ::::
