@@ -34,6 +34,8 @@ h1, h2, h3 {
     position: sticky;
     top: 0;
     z-index: 10;
+    background-color: var(--primary);
+    border-bottom: 1px solid var(--tertiary);
 }
 
 .menu {
@@ -163,10 +165,17 @@ h1, h2, h3 {
     max-width: 700px;        
     margin: 0 auto;        
     text-align: center;
+    padding-bottom: 30px;
+}
+
+.spaces {
+    padding-top: 30px;      
 }
 
 .intro p {
-    font-size : 1.2rem;
+    font-family : Georgia, serif;
+    font-style : italic;
+    font-size : 1.3rem;
     line-height: 1.8;
 }
 
