@@ -307,14 +307,14 @@ h1, h2, h3 {
 }
 
 .about-photo {
-    width: 40%;
+    width: 42%;
     height: 560px;
     object-fit: cover;               
     border: 2px solid var(--tertiary);
 }
 
 .about-text {
-    width: 60%;    
+    width: 58%;    
 }
 
 .about-intro {
@@ -389,7 +389,7 @@ h1, h2, h3 {
     font-weight: bold;
 }
 
-.map{
+.map {
     width: 50%;
     min-height: 450px;
     border: 2px solid var(--tertiary);
@@ -430,7 +430,7 @@ h1, h2, h3 {
     color: var(--tertiary);
 }
 
-.footer a{
+.footer a {
     color: var(--primary);
     text-decoration: none;
 }
@@ -452,7 +452,7 @@ h1, h2, h3 {
     background-color: var(--secondary);
     color: var(--primary);
     text-align: center;
-    padding: 60px 8%;
+    padding: 50px 8%;
 }
 
 .page-header h1 {
@@ -604,14 +604,14 @@ h1, h2, h3 {
 }
 
 .event-photo {
-    width: 55%;
+    width: 50%;
     height: 400px;
     object-fit: cover;
     border: 2px solid var(--tertiary);
 }
 
 .event-text {
-    width: 45%;
+    width: 50%;
 }
 
 .event-label {
@@ -760,7 +760,6 @@ h1, h2, h3 {
 
     .subtitle {
         font-size: 1.3rem;
-        font-weight: normal;
     }
 
     .events-grid {

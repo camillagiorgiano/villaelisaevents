@@ -650,7 +650,7 @@ setTimeout(checkCookie, 1500);
 
 I used Claude (Anthropic) as a helper. I studied and tested every part. 
 
-- **Logo and icons:** - **Logo and icons:** three logo proposals (I chose the roof of the villa) and the six gold icons
+- **Logo and icons:** three logo proposals (I chose the roof of the villa) and the six gold icons
 - **Cookie:** help to adapt the course example and to add `setTimeout`
 - **Error correction:** help to find bugs and understand the error messages
 - **Carousel:** the JavaScript of the Spaces carousel on the landing page
