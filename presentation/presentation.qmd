@@ -165,7 +165,6 @@ The landing page
 ::: {.column width="40%"}
 - Flexbox puts the logo on the left and the menu on the right
 - The "Discover" menu opens with CSS only, no JavaScript
-- The menu links jump to the sections of the page
 :::
 
 ::: {.column width="60%"}
@@ -407,7 +406,7 @@ Three new pages
     background-color: var(--secondary);
     color: var(--primary);
     text-align: center;
-    padding: 60px 8%;
+    padding: 50px 8%;
 }
 ```
 :::
@@ -596,7 +595,6 @@ setTimeout(checkCookie, 1500);
 :::: {.columns}
 
 ::: {.column width="58%"}
-- **My first commit said "nothing to commit".** The terminal was in another folder: now I use the terminal inside VS Code.
 - **The page showed "!DOCTYPE html>".** One missing `<` on the first line breaks the page.
 - **The vertical hero photo was always cut.** With `background-size: cover` I needed a wide photo, so I cropped it.
 - **The carousel arrows did nothing.** The JS looked for `.gallery-item`, the HTML used `.space`: the browser Console showed the error.
